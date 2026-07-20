@@ -41,7 +41,7 @@
 
 | 이름     | 역할 | 담당 | GitHub |
 |--------| --- | --- | --- |
-| AISTAR | 팀장 | 백엔드·ML | [@아이디](https://github.com/아이디) |
+| 홍길동 | 팀장 | 백엔드·ML | [@아이디](https://github.com/아이디) |
 | 000    | 팀원 | 프론트엔드 | [@아이디](https://github.com/아이디) |
 | 000    | 팀원 | DB·API | [@아이디](https://github.com/아이디) |
 | 000    | 팀원 | 관리자·배포 | [@아이디](https://github.com/아이디) |
